@@ -1,0 +1,10 @@
+{
+  "ready": true,
+  "version": "2.50.547",
+  "build": "547",
+  "bundleId": "de.p1337.LoRaLab",
+  "manifest": "manifest-547.plist",
+  "ipa": "BikeXercise-2.50.547-547.ipa",
+  "sha256": "e2cd6661c6d791771b549e6a9c0af73195c0aee30efdcfacd6e273d404fba5ff",
+  "publishedAt": "2026-12-13T14:10:32.725962+00:00"
+}
